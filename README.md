@@ -2,7 +2,7 @@
 
 💻 Software Engineer | 👀 Computer Vision Enthusiast | 🚀 Open Source Learner 
 
-- 🔭 Currently working on: [First Aid Bot](https://github.com/lekuG12/MasterProject)
+- 🔭 Currently working on: [A.L.F.R.E.D](https://github.com/lekuG12/PROJECT-A.L.F.R.E.D)
 - 🌱 Exploring: AI-powered applications and scalable backend systems  
 - 💬 Ask me about: Python, Java, Flask, Spring & Springboot, APIs
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/leku-genuine-tita-573720272/) | [Email](mailto:titaleku003@gmail.com)  
